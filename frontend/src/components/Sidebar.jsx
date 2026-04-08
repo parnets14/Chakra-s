@@ -1,7 +1,8 @@
 import { NavLink } from 'react-router-dom';
 import {
   HomeIcon, ShoppingCartIcon, CubeIcon, WrenchScrewdriverIcon,
-  TruckIcon, ChartBarIcon, ClipboardDocumentListIcon, BuildingStorefrontIcon
+  TruckIcon, ChartBarIcon, ClipboardDocumentListIcon, BuildingStorefrontIcon,
+  BuildingOfficeIcon
 } from '@heroicons/react/24/outline';
 
 const navItems = [
@@ -9,7 +10,9 @@ const navItems = [
   { label: 'Vendors', path: '/vendors', icon: BuildingStorefrontIcon },
   { label: 'Purchase Orders', path: '/purchase-orders', icon: ShoppingCartIcon },
   { label: 'Inventory', path: '/inventory', icon: CubeIcon },
+  { label: 'Warehouses', path: '/warehouses', icon: BuildingOfficeIcon },
   { label: 'Work Orders', path: '/work-orders', icon: WrenchScrewdriverIcon },
+  { label: 'OEM / Contract', path: '/oem', icon: BuildingOfficeIcon },
   { label: 'Sales Orders', path: '/sales-orders', icon: ClipboardDocumentListIcon },
   { label: 'Dispatch', path: '/dispatch', icon: TruckIcon },
   { label: 'Reports', path: '/reports', icon: ChartBarIcon },
